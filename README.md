@@ -1,18 +1,139 @@
-# 💫 About Me:
-A motivated Data Analyst and Python Developer with practical experience in data cleaning, visualization, and machine learning. Proven ability to deliver end-to-end analytics solutions, demonstrated through a successful freelance project for a retail client. Proficient in Python, SQL, and tools like Excel and Jupyter, with strong skills in building dashboards and extracting actionable insights. Currently pursuing a B.E. in Computer Science, with a keen interest in AI-driven systems and data-driven decision-making.
+# 👋 Hi, I'm Mohammed Yusuf
 
+💡 **Data Analyst | Python Developer | AI & Machine Learning Enthusiast**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_md_yusuf__5?igsh=MW96NHdrOGxwdXhqNg==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohammed-yusuf-b5b934280/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@chuptympass?si=sKgkLjuuWEAFAolA) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammedyusuf1535s@gmail.com) 
+🚀 Turning raw data into actionable insights & intelligent systems
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yusuf1535s&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=yusuf1535s&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yusuf1535s&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🔗 **Portfolio:** https://myportfolio-ep4b.vercel.app/
 
 ---
-[![](https://visitcount.itsvg.in/api?id=yusuf1535s&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Professional Summary
+
+Results-driven Data Analyst and Python Developer with hands-on experience in data analysis, machine learning, and AI automation. Delivered end-to-end analytics solutions for a retail client during a 6-month freelance engagement, earning a ⭐ 4-star client rating.
+
+Strong ability to:
+
+* Build **data pipelines**
+* Develop **ML-powered applications**
+* Deliver **business insights from data**
+
+🎓 Currently pursuing **B.E. in Computer Science (7.8 CGPA)**
+
+---
+
+## 💼 Professional Experience
+
+### 📊 Freelance Data Analyst (Remote)
+
+**Client: Retail Supermarket | Nov 2023 – Apr 2024**
+
+* Built end-to-end **data cleaning pipelines** using Python & Excel
+* Created **interactive dashboards** for sales, inventory & customer behavior
+* Delivered **actionable insights** that improved stock decisions
+* Managed multiple projects with tight deadlines
+* Achieved ⭐ **4-star client satisfaction rating**
+
+---
+
+## 🚀 Key Projects
+
+### 🤖 Anti-Procrastination Coach (2025)
+
+**Tech:** Python, AI Automation, Behavioural Analysis
+
+* Built an AI-based system to track tasks & detect procrastination
+* Designed **pattern detection + rule-based logic system**
+* Generates **personalized productivity suggestions**
+
+---
+
+### ♟️ Mini Chess Engine (2024)
+
+**Tech:** Python, OOP, Algorithms
+
+* Developed full chess logic (castling, en passant, checkmate, etc.)
+* Implemented clean **object-oriented design**
+* Focused on **edge case handling & game state management**
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Languages
+
+* Python
+* SQL
+
+### 📊 Data & Analytics
+
+* Data Cleaning
+* Data Visualization
+* Statistical Analysis
+* Predictive Modelling
+
+### 🤖 AI / ML
+
+* Machine Learning
+* AI Automation
+* Behavioural Analysis
+* Rule-based Systems
+
+### 🧰 Tools
+
+* Excel (Advanced)
+* Jupyter Notebook
+* VS Code
+* Git & GitHub
+
+---
+
+## 🎓 Education
+
+🎓 **B.E. Computer Science**
+Government Engineering College, Chamarajanagara (VTU)
+📊 CGPA: 7.8
+
+---
+
+## 🏆 Achievements & Certifications
+
+* 📜 Data Science Certification — Internshala (6 Months)
+* ⭐ 4-Star Freelance Client Rating
+* 👨‍💼 Team Leader (College Project – Backend Development)
+
+---
+
+## 🌐 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white)](https://myportfolio-ep4b.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/mohammed-yusuf-b5b934280/)
+[![GitHub](https://img.shields.io/badge/GitHub-000?logo=github\&logoColor=white)](https://github.com/yusuf1535s)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:mohammedyusuf1535s@gmail.com)
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=yusuf1535s\&theme=tokyonight\&hide_border=true\&include_all_commits=true)
+![](https://nirzak-streak-stats.vercel.app/?user=yusuf1535s\&theme=tokyonight\&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=yusuf1535s\&theme=tokyonight\&hide_border=true\&layout=compact)
+
+---
+
+## ⚡ Current Focus
+
+* 📊 Advanced Data Analytics Projects
+* 🤖 AI-powered Applications
+* 🌐 Building real-world portfolio
+
+---
+
+## 🚀 Availability
+
+✅ Open to **On-site / Hybrid / Remote roles in Bangalore**
+📩 Available to join immediately
+
+---
+
+![Profile Views](https://visitcount.itsvg.in/api?id=yusuf1535s\&icon=5\&color=6)
